@@ -196,8 +196,7 @@ Očekávané slabiny kódu:
 
 ### 5.4 Uchycení a umístění čidla
 
-HC-SR04 je umístěn na zemi pod cvičícím a míří svisle nahoru. *Držák budu teprve dělat. V CADU vytvořím a vytisknu podložku a držák na senzory*
-
+HC-SR04 je přidělán k pásu na cvičícím a míří dolů na zem. *V CADU vytvořím a vytisknu podložku a držák na senzor. Použití pouze jednoho senzoru? Funkční by to bylo a i o dost více praktičtější. Větší přesnost?*
 ## 6. Testování
 
 *Až dodělám zbytek*
